@@ -241,6 +241,22 @@
 
   li {
     white-space: nowrap;
+
+    // In the desktop sidebar, let long entries (e.g. employer) wrap instead of
+    // overflowing, with the wrapped line aligned under the text, not the icon
+    @include breakpoint($large) {
+      white-space: normal;
+      overflow-wrap: break-word;
+
+      &.author__desktop {
+        display: flex;
+        align-items: baseline;
+
+        i {
+          flex-shrink: 0;
+        }
+      }
+    }
   }
 
   a {
