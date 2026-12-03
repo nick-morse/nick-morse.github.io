@@ -7,7 +7,7 @@ author_profile: true
 
 ## Rotating-disk turbulent boundary layer
 
-The following are two visualizations from direct numerical simulations (DNS) of the rotating-disk (von Kármán) three-dimensional turbulent boundary layer, performed using <a href="https://neko.cfd">Neko</a>
+The following are three visualizations from direct numerical simulations (DNS) of the rotating-disk (von Kármán) three-dimensional turbulent boundary layer, performed using <a href="https://neko.cfd">Neko</a>
 
 <div class="gallery-video-col" style="display:flex;flex-direction:column;gap:2rem;">
   <div style="width:100%;max-width:900px;margin:0 auto;">
@@ -21,7 +21,14 @@ The following are two visualizations from direct numerical simulations (DNS) of 
         allowfullscreen>
       </iframe>
     </div>
-    <p style="text-align:center;">APS Gallery of Fluid Motion 2026 submission for an extreme-scale DNS of the rotating-disk turbulent boundary layer up to $Re_\tau = 2300$ with 52 million spectral elements (18 billion grid points), performed using 3072 GH200 superchips on JUPITER</p>
+    <p style="text-align:center;"><a href="https://doi.org/10.1103/APS.DFD.2026.GFM.V4367059" target="_blank" rel="noopener">APS Gallery of Fluid Motion 2026</a> submission for an extreme-scale DNS of the rotating-disk turbulent boundary layer up to $Re_\tau = 2300$ with 52 million spectral elements (18 billion grid points), performed using 3072 GH200 superchips on JUPITER</p>
+  </div>
+
+  <div style="width:100%;max-width:900px;margin:0 auto;">
+    <a href="https://zoomhub.net/c/ZSaP7PcskCZ" target="_blank" rel="noopener">
+      <img src="/images/warped_disk.jpg" alt="Vortical structures in the rotating-disk turbulent boundary layer" style="width:100%;height:auto;">
+    </a>
+    <p style="text-align:center;">Vortical structures in the rotating-disk turbulent boundary layer (<a href="https://zoomhub.net/c/ZSaP7PcskCZ" target="_blank" rel="noopener">click to explore the full-resolution image on ZoomHub</a>)</p>
   </div>
 
   <div style="width:100%;max-width:900px;margin:0 auto;">
